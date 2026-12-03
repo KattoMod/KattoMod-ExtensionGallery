@@ -1,8 +1,8 @@
-# TurboWarp Extension Gallery
+# KattoMod Extension Gallery
 
-User-contributed unsandboxed extension gallery for TurboWarp.
+User-contributed extension gallery for KattoMod.
 
-https://extensions.turbowarp.org/
+https://kattomod.github.io/KattoMod-ExtensionGallery/
 
 ## Contributing
 
